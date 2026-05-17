@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-dark text-white antialiased;
+  background-image: radial-gradient(circle at 20% 20%, rgba(46, 168, 255, 0.2), transparent 35%),
+    radial-gradient(circle at 80% 0%, rgba(10, 77, 155, 0.22), transparent 30%);
+}
+
+.tech-grid {
+  background-size: 40px 40px;
+}
+
+.glass-card {
+  @apply border border-white/10 bg-white/5 backdrop-blur;
+}
